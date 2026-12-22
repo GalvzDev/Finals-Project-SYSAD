@@ -1,0 +1,1 @@
+Get-Content db\migrations\*.sql
